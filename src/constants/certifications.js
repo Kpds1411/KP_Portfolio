@@ -2,6 +2,8 @@ import pl300Badge from "../assets/badges/img1.png";
 import dp900Badge from "../assets/badges/img2.png";
 import sqlAiDeveloperBadge from "../assets/badges/img3.png";
 import dp600Badge from "../assets/badges/img4.png";
+import dp700Badge from "../assets/badges/img5.png";
+import dp700Certificate from "../assets/certificate-dp700.jpeg";
 import dp800Certificate from "../assets/certificate-dp800.jpeg";
 
 // Main badges shown in the hero section, in display order
@@ -15,6 +17,11 @@ const heroBadges = [
     key: "dp-600",
     title: "Microsoft Certified: Fabric Analytics Engineer Associate",
     image: dp600Badge,
+  },
+  {
+    key: "dp-700",
+    title: "Microsoft Certified: Fabric Data Engineer Associate",
+    image: dp700Badge,
   },
   {
     key: "dp-900",
@@ -82,6 +89,14 @@ const certificationsData = [
     text: "Certified in Microsoft SQL AI Development with the Microsoft DP-800: SQL AI Developer Associate certification. Skilled in developing intelligent database solutions, integrating AI capabilities with SQL, and leveraging advanced data technologies to build efficient, scalable, and AI-powered applications.",
     originalLink:
       "https://learn.microsoft.com/en-us/users/KeyurPatel-9440/credentials/B9EA4C30F8ABBE36",
+  },
+  {
+    key: "5",
+    title: "Microsoft DP-700",
+    imageUrl: dp700Certificate,
+    text: "Certified in Microsoft Fabric data engineering with the Microsoft DP-700: Fabric Data Engineer Associate certification. Skilled in ingesting and transforming data, securing and managing analytics solutions, and monitoring and optimizing data engineering workloads in Microsoft Fabric.",
+    originalLink:
+      "https://learn.microsoft.com/api/credentials/share/en-us/KeyurPatel-9440/3CA75ADB0CDB369A?sharingId=15AD0F0A10BEE80A",
   },
 ];
 

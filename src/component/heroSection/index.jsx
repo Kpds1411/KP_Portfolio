@@ -38,7 +38,7 @@ const HeroSection = ({ isDarkMode }) => {
         </div>
 
         <div className="col-span-2 min-w-0 md:col-span-1">
-          <div className="grid max-w-md grid-cols-4 gap-3 md:gap-4">
+          <div className="grid max-w-xl grid-cols-5 gap-3 md:gap-4">
             {heroBadges.map((badge) => (
               <img
                 key={badge.key}
